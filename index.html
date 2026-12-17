@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0d1226">
+<title>雾港夜铺 · 深夜小店经营</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud">
+    <span id="hudNight" class="pill">第 1 晚</span>
+    <span id="hudClock" class="clock">22:00</span>
+    <div id="hudBar"><i></i></div>
+    <span id="hudMoney" class="money">¥0</span>
+    <button id="btnSound" class="hbtn" title="声音">🔇</button>
+    <button id="btnPause" class="hbtn" title="暂停">Ⅱ</button>
+  </header>
+  <main id="main">
+    <div id="stageWrap">
+      <canvas id="cv" width="960" height="600"></canvas>
+      <div id="labels"></div>
+      <div id="toasts"></div>
+    </div>
+    <aside id="panel">
+      <div id="queueBar"></div>
+      <div id="panelBody"></div>
+    </aside>
+  </main>
+  <div id="overlay" class="hidden"><div id="sheet"></div></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
